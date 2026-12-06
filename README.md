@@ -55,8 +55,12 @@ The implementation caps iterations, checks convergence against a numerical toler
 
 ---
 
-## Installation & Usage
-
 ### 1. Install Dependencies
 ```bash
 pip install -r requirements.txt
+```
+
+---
+
+## Background & Provenance
+Originally developed as my final project for Harvard's CS50's Introduction to Programming with Python (CS50P), with the linked walkthrough recorded for that submission. This repository reflects post-submission refinements—including modular pricing/Greek helpers, stricter input and Newton-Raphson Vega guards, and expanded pytest unit tests—written as my own original work.
