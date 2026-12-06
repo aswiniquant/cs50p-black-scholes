@@ -2,7 +2,7 @@
 
 **Video Demo:** https://youtu.be/xJNI1_oXwsA
 
-A command-line quantitative pricing and implied volatility utility in Python built around the Black-Scholes-Merton model for European call and put options. It separates pure pricing, sensitivity (Greeks), and numerical root-finding routines from interactive CLI prompts, enforces input domain validation, and includes unit tests via `pytest`.
+A command-line quantitative pricing and implied volatility utility in Python built around the Black-Scholes-Merton Model for European call and put options. It separates pure pricing, sensitivity (Greeks), and numerical root-finding routines from interactive CLI prompts, enforces input domain validation, and includes unit tests via `pytest`.
 
 ---
 
